@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ponytail"
+version = "0.1.0"
+description = "Lazy senior dev mode for AI agents. The best code is the code you never written."
+readme = "README.md"
+license = {text = "MIT"}
+keywords = ["ai-agents", "prompt-engineering", "developer-tools", "yagni", "lazy"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Code Generators",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/DietrichGebert/ponytail"
+Repository = "https://github.com/DietrichGebert/ponytail"
+
+[project.optional-dependencies]
+mcp = ["mcp >= 1.0.0"]
+
+[project.scripts]
+ponytail = "ponytail.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ponytail*"]
